@@ -1,0 +1,620 @@
+{
+  "scope": "HF02 V12 · 全市场 · 3 秒窗",
+  "versions": {
+    "A": "BalancedObserve",
+    "B": "StrictAvoidFalseAlarm"
+  },
+  "notes": [
+    "人工与自动验收输入。A、B 的 previous、score、events 为两版实录，公共三轴及分支已经逐拍对齐。",
+    "clock 为留档行情自然时间，trade_day 为交易日，source_ns 是原始时间键。两版事件序号不用于匹配。",
+    "events 为空仅表示本拍无发布事件。derived_cells 为按 grid.csv 数据行从 1 编号的复算格，显示权重 > 1e-9，核对容差为 1e-7。非正常推理时该字段为空值。",
+    "A_only_diagnostic 只来自默认版的补充材料。mean_net 为可比成员等权净卖占比。此处无 B 版成员明细。"
+  ],
+  "source_sha256": {
+    "grid.csv": "130866fa63052ac1ec97213801120b685506474b2e530a5f6013a3b199b4deef",
+    "facts.json.gz": "5b907745b97583ff7d718fb30fd267f4a39d3cabb21c3589154446456c633807",
+    "native.tgz": "b454980d5a3be26548c00ea7d9bf31fb92d819ac9ac68dcf52d13e90c6dd7e1c",
+    "strict.tgz": "ba22c373e4b323b8868135fa1263ff494ccb60cbd38c68195504065cb71a4c40"
+  },
+  "rows": [
+    {
+      "case_id": "T01",
+      "clock": "2024-02-26 09:31:09.0",
+      "trade_day": "20240226",
+      "source_ns": "1708939869000000000",
+      "status": "SynergyJudged",
+      "comparable": 60,
+      "pressed": 39,
+      "BIZ": [
+        0.65,
+        0.8480172283719463,
+        0
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.29999999999999993,
+        "events": []
+      },
+      "derived_cells": [
+        {
+          "row": 25,
+          "weight": 1,
+          "center_A": 0.3,
+          "center_B": 0.3
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.29999999999999993,
+        "events": []
+      }
+    },
+    {
+      "case_id": "T01",
+      "clock": "2024-02-26 09:31:09.5",
+      "trade_day": "20240226",
+      "source_ns": "1708939869500000000",
+      "status": "SynergyJudged",
+      "comparable": 60,
+      "pressed": 36,
+      "BIZ": [
+        0.6,
+        0.8128837146112017,
+        0.41666666666666663
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.6866666666666662,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "10",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.6666666666666665)|(LooseTiming|0.3333333333333335)]"
+          }
+        ]
+      },
+      "derived_cells": [
+        {
+          "row": 25,
+          "weight": 0.333333333333,
+          "center_A": 0.3,
+          "center_B": 0.3
+        },
+        {
+          "row": 26,
+          "weight": 0.666666666667,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.6866666666666662,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "10",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.6666666666666665)|(LooseTiming|0.3333333333333335)]"
+          }
+        ]
+      },
+      "A_only_diagnostic": {
+        "key": "w3-0226-10",
+        "symbol": "M",
+        "estimated_sell": 8,
+        "estimated_buy": 160,
+        "last_hit_offset_s": -1.5
+      }
+    },
+    {
+      "case_id": "T02",
+      "clock": "2024-02-26 10:30:01.0",
+      "trade_day": "20240226",
+      "source_ns": "1708943401000000000",
+      "status": "SynergyJudged",
+      "comparable": 60,
+      "pressed": 21,
+      "BIZ": [
+        0.35,
+        0.8656512349718603,
+        1
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7449999999999998,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "12",
+            "step": "1",
+            "logged_groups_raw": "[(DisputedStrongNarrow|0.75)|(BroadStrong|0.24999999999999994)]"
+          }
+        ]
+      },
+      "derived_cells": [
+        {
+          "row": 18,
+          "weight": 0.75,
+          "center_A": 0.7,
+          "center_B": 0.5
+        },
+        {
+          "row": 27,
+          "weight": 0.25,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.5950000000000002,
+        "events": []
+      }
+    },
+    {
+      "case_id": "T02",
+      "clock": "2024-02-26 10:30:01.5",
+      "trade_day": "20240226",
+      "source_ns": "1708943401500000000",
+      "status": "SynergyJudged",
+      "comparable": 60,
+      "pressed": 36,
+      "BIZ": [
+        0.6,
+        0.8617897415567474,
+        0.8333333333333334
+      ],
+      "A": {
+        "previous": "PhaseActiveSelling",
+        "previous_sequence": "12",
+        "candidate_hold_before": 0,
+        "score": 0.88,
+        "events": [
+          {
+            "kind": "MemberDomainUpdated",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "12",
+            "step": "2",
+            "logged_groups_raw": "[(BroadStrong|1.0)]"
+          }
+        ]
+      },
+      "derived_cells": [
+        {
+          "row": 27,
+          "weight": 1,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.88,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "12",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|1.0)]"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "T03",
+      "clock": "2024-02-24 00:30:45.5",
+      "trade_day": "20240226",
+      "source_ns": "1708734645500000000",
+      "status": "SynergyIsolatedDragVeto",
+      "comparable": 12,
+      "pressed": 2,
+      "BIZ": [
+        0.16666666666666666,
+        0.6584123581628916,
+        0.46666666666715173
+      ],
+      "A": {
+        "previous": "PhaseSellReignited",
+        "previous_sequence": "7",
+        "candidate_hold_before": 0,
+        "score": 0.12,
+        "events": []
+      },
+      "derived_cells": null,
+      "B": {
+        "previous": "PhasePostPressObserve",
+        "previous_sequence": "7",
+        "candidate_hold_before": 0,
+        "score": 0.12,
+        "events": []
+      }
+    },
+    {
+      "case_id": "T03",
+      "clock": "2024-02-23 23:23:48.5",
+      "trade_day": "20240226",
+      "source_ns": "1708730628500000000",
+      "status": "SynergyLegalZero",
+      "comparable": 12,
+      "pressed": 0,
+      "BIZ": [
+        0,
+        null,
+        null
+      ],
+      "A": {
+        "previous": "PhaseSellReignited",
+        "previous_sequence": "5",
+        "candidate_hold_before": 0,
+        "score": 0,
+        "events": []
+      },
+      "derived_cells": null,
+      "B": {
+        "previous": "PhaseSellReignited",
+        "previous_sequence": "5",
+        "candidate_hold_before": 0,
+        "score": 0,
+        "events": []
+      }
+    },
+    {
+      "case_id": "T03",
+      "clock": "2024-02-23 21:00:00.5",
+      "trade_day": "20240226",
+      "source_ns": "1708722000500000000",
+      "status": "SynergyDomainInsufficient",
+      "comparable": 0,
+      "pressed": 0,
+      "BIZ": [
+        null,
+        null,
+        null
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": null,
+        "events": []
+      },
+      "derived_cells": null,
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": null,
+        "events": []
+      }
+    },
+    {
+      "case_id": "T04",
+      "clock": "2024-02-28 00:45:27.5",
+      "trade_day": "20240228",
+      "source_ns": "1709081127500000000",
+      "status": "SynergyJudged",
+      "comparable": 12,
+      "pressed": 4,
+      "BIZ": [
+        0.3333333333333333,
+        0.7039865820709408,
+        0.8833333333332121
+      ],
+      "A": {
+        "previous": "PhaseSellReignited",
+        "previous_sequence": "8",
+        "candidate_hold_before": 0,
+        "score": 0.6499888183924507,
+        "events": []
+      },
+      "derived_cells": [
+        {
+          "row": 15,
+          "weight": 0.400055908038,
+          "center_A": 0.5,
+          "center_B": 0.3
+        },
+        {
+          "row": 18,
+          "weight": 0.433277425296,
+          "center_A": 0.7,
+          "center_B": 0.5
+        },
+        {
+          "row": 24,
+          "weight": 0.080011181608,
+          "center_A": 0.88,
+          "center_B": 0.88
+        },
+        {
+          "row": 27,
+          "weight": 0.086655485059,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "PhaseSellReignited",
+        "previous_sequence": "8",
+        "candidate_hold_before": 0,
+        "score": 0.4833221517257844,
+        "events": []
+      }
+    },
+    {
+      "case_id": "T04",
+      "clock": "2024-02-26 13:30:01.5",
+      "trade_day": "20240226",
+      "source_ns": "1708954201500000000",
+      "status": "SynergyJudged",
+      "comparable": 58,
+      "pressed": 24,
+      "BIZ": [
+        0.41379310344827586,
+        0.7633427532391118,
+        0.8333333333333334
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7866132557065139,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "14",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.4646819704216112)|(DisputedStrongNarrow|0.35203179577394783)|(BroadMediumTight|0.10428354681976815)]"
+          }
+        ]
+      },
+      "derived_cells": [
+        {
+          "row": 15,
+          "weight": 0.079002686985,
+          "center_A": 0.5,
+          "center_B": 0.3
+        },
+        {
+          "row": 18,
+          "weight": 0.352031795774,
+          "center_A": 0.7,
+          "center_B": 0.5
+        },
+        {
+          "row": 24,
+          "weight": 0.10428354682,
+          "center_A": 0.88,
+          "center_B": 0.88
+        },
+        {
+          "row": 27,
+          "weight": 0.464681970422,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7004063591547895,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "14",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.4646819704216112)|(DisputedStrongNarrow|0.35203179577394783)|(BroadMediumTight|0.10428354681976815)]"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "T05",
+      "clock": "2024-02-24 00:00:47.5",
+      "trade_day": "20240226",
+      "source_ns": "1708732847500000000",
+      "status": "SynergyJudged",
+      "comparable": 12,
+      "pressed": 5,
+      "BIZ": [
+        0.4166666666666667,
+        0.8817716014656916,
+        0.7333333333335759
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7994444444445248,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "7",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.5833333333333335)|(DisputedStrongNarrow|0.38888888888929296)|(DisputedMediumBreadth|2.7777777777373548e-2)]"
+          }
+        ]
+      },
+      "derived_cells": [
+        {
+          "row": 17,
+          "weight": 0.027777777777,
+          "center_A": 0.5,
+          "center_B": 0.3
+        },
+        {
+          "row": 18,
+          "weight": 0.388888888889,
+          "center_A": 0.7,
+          "center_B": 0.5
+        },
+        {
+          "row": 26,
+          "weight": 0.038888888888,
+          "center_A": 0.88,
+          "center_B": 0.88
+        },
+        {
+          "row": 27,
+          "weight": 0.544444444445,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7161111111111916,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "7",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.5833333333333335)|(DisputedStrongNarrow|0.38888888888929296)|(DisputedMediumBreadth|2.7777777777373548e-2)]"
+          }
+        ]
+      },
+      "A_only_diagnostic": {
+        "key": "w3-0226-07",
+        "sell": 5,
+        "buy": 7,
+        "sell_but_buy_more": 4,
+        "mean_net": -0.4631374733129119
+      }
+    },
+    {
+      "case_id": "T05",
+      "clock": "2024-02-28 23:00:43.0",
+      "trade_day": "20240229",
+      "source_ns": "1709161243000000000",
+      "status": "SynergyJudged",
+      "comparable": 12,
+      "pressed": 5,
+      "BIZ": [
+        0.4166666666666667,
+        0.867779184290963,
+        0.7333333333332728
+      ],
+      "A": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7994444444444239,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "5",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.5833333333333335)|(DisputedStrongNarrow|0.3888888888887878)|(DisputedMediumBreadth|2.77777777778787e-2)]"
+          }
+        ]
+      },
+      "derived_cells": [
+        {
+          "row": 17,
+          "weight": 0.027777777778,
+          "center_A": 0.5,
+          "center_B": 0.3
+        },
+        {
+          "row": 18,
+          "weight": 0.388888888889,
+          "center_A": 0.7,
+          "center_B": 0.5
+        },
+        {
+          "row": 26,
+          "weight": 0.038888888889,
+          "center_A": 0.88,
+          "center_B": 0.88
+        },
+        {
+          "row": 27,
+          "weight": 0.544444444444,
+          "center_A": 0.88,
+          "center_B": 0.88
+        }
+      ],
+      "B": {
+        "previous": "Idle",
+        "previous_sequence": null,
+        "candidate_hold_before": 0,
+        "score": 0.7161111111110907,
+        "events": [
+          {
+            "kind": "WaveOpened",
+            "phase": "PhaseActiveSelling",
+            "wave_seq": "5",
+            "step": "1",
+            "logged_groups_raw": "[(BroadStrong|0.5833333333333335)|(DisputedStrongNarrow|0.3888888888887878)|(DisputedMediumBreadth|2.77777777778787e-2)]"
+          }
+        ]
+      },
+      "A_only_diagnostic": {
+        "key": "w3-0229-05",
+        "sell": 5,
+        "buy": 5,
+        "sell_but_buy_more": 1,
+        "mean_net": 0.08472887726253701
+      }
+    }
+  ],
+  "four_day_comparison": {
+    "rows": 273616,
+    "valid": 223120,
+    "SynergyJudged": 206946,
+    "SynergyIsolatedDragVeto": 15136,
+    "SynergyLegalZero": 1038,
+    "SynergyDomainInsufficient": 50496,
+    "veto_all_xyz": 10178,
+    "above_A": 12641,
+    "above_B": 8658,
+    "open_A": 65,
+    "open_B": 69,
+    "both_open": 43,
+    "down_cross": 3983,
+    "down_cross_A_open": 19,
+    "equal_different_open": 18,
+    "multi_only": 616,
+    "single_overlap": 896
+  },
+  "one_rule_preview": {
+    "R17": {
+      "hits": 40805,
+      "open_A": 18,
+      "single_cross": 1499
+    },
+    "R18": {
+      "hits": 13281,
+      "open_A": 24,
+      "single_cross": 1741
+    }
+  }
+}
